@@ -1730,7 +1730,7 @@ const BENJAMIND={
     CALC:{n:"A.D. Cala Pozuelo 'C'",k:[C.azul,C.blanco]},
     POZE:{n:"C.F. Pozuelo de Alarcón 'E'",k:[C.verde,C.verde]}
   },
-  order:["RETB","DLL","UADE","TAB","CALB","CALC","UADB","ARAD","UADC","POZE","ESC"],
+  order:["DLL","TAB","RETB","UADE","CALB","UADB","CALC","UADC","ARAD","POZE","ESC"],
   zones:{}, zoneLegend:[],
   dates:["16/10","23/10","06/11","13/11","20/11","27/11","11/12","18/12","15/01","22/01","29/01"],
   m:{
@@ -1741,7 +1741,7 @@ const BENJAMIND={
    5:[["RETB","CALB",1,0,"20/11","18:30"],["POZE","UADE",0,1,"20/11","17:30"],["ARAD","ESC",0,0,"20/11","18:30"],["CALC","DLL",0,1,"20/11","17:30"],["TAB","UADB",1,0,"20/11","19:30"]],
    6:[["CALB","TAB",0,1,"27/11","17:30"],["UADE","RETB",0,1,"27/11","19:30"],["ESC","POZE",0,1,"27/11","18:30"],["DLL","UADC",1,0,"27/11","18:30"],["UADB","CALC",0,1,"27/11","17:30"]],
    7:[["CALB","UADE",0,1,"11/12","18:30"],["RETB","ESC",1,0,"11/12","17:30"],["ARAD","DLL",0,1,"11/12","17:30"],["UADC","UADB",0,1,"11/12","19:30"],["TAB","CALC",1,0,"11/12","18:30"]],
-   8:[["UADE","TAB",null,null,"18/12","17:30"],["ESC","CALB",null,null,"18/12","18:30"],["DLL","POZE",null,null,"18/12","18:30"],["UADB","ARAD",null,null,"18/12","17:30"],["CALC","UADC",null,null,"18/12","19:30"]],
+   8:[["UADE","TAB",0,1,"18/12","17:30"],["ESC","CALB",0,1,"18/12","18:30"],["DLL","POZE",1,0,"18/12","18:30"],["UADB","ARAD",1,0,"18/12","17:30"],["CALC","UADC",0,0,"18/12","19:30"]],
    9:[["UADE","ESC",null,null,"15/01","19:30"],["RETB","DLL",null,null,"15/01","17:30"],["POZE","UADB",null,null,"15/01","18:30"],["ARAD","CALC",null,null,"15/01","17:30"],["TAB","UADC",null,null,"15/01","18:30"]],
    10:[["TAB","ESC",null,null,"22/01","19:30"],["DLL","CALB",null,null,"22/01","18:30"],["UADB","RETB",null,null,"22/01","17:30"],["CALC","POZE",null,null,"22/01","17:30"],["UADC","ARAD",null,null,"22/01","18:30"]]
   },
@@ -1756,7 +1756,8 @@ const BENJAMIND={
    4:{ref:"García Merinero, Javier"},
    5:{ref:"García Merinero, Javier"},
    6:{ref:"Carrera Hornés, Gonzalo"},
-   7:{ref:"Vallejo Gómez, Christian"}
+   7:{ref:"Vallejo Gómez, Christian"},
+   8:{ref:"García Rodríguez, Sergi"}
   },
   scorers:[],
   scorersNote:"La RFFM no publica goleadores en esta categoría.",
@@ -1856,7 +1857,7 @@ const PREBENJAMINB={
    5:[["NBN","ESCC",1,0,"20/11","18:50","Villanueva de la Cañada - Colegio SEK El Castillo"],["NBL","CNV",0,1,"20/11","19:40","Villanueva del Pardillo - Colegio Vallmont"],["NBH","RMJB",1,0,"20/11","18:50","Villanueva del Pardillo - Colegio Vallmont"],["ESC","SEKB",0,0,"20/11","19:40","Villanueva de la Cañada - Colegio SEK El Castillo"],["FRMC","VAL",0,1,"20/11","18:00","Villanueva del Pardillo - Colegio Vallmont"]],
    6:[["ESCC","SEKA",0,1,"27/11","18:00","Villanueva de la Cañada - Colegio SEK El Castillo"],["CNV","NBN",0,0,"27/11","19:40","Villanueva del Pardillo - Colegio Vallmont"],["RMJB","NBL",1,0,"27/11","18:50","Villanueva del Pardillo - Colegio Vallmont"],["SEKB","NBH",0,1,"27/11","18:50","Villanueva de la Cañada - Colegio SEK El Castillo"],["VAL","ESC",1,0,"27/11","18:00","Villanueva del Pardillo - Colegio Vallmont"]],
    7:[["ESCC","CNV",0,1,"11/12","18:50","Villanueva del Pardillo - Colegio Vallmont"],["NBN","RMJB",0,1,"11/12","19:40","Villanueva de la Cañada - Colegio SEK El Castillo"],["NBL","SEKB",1,0,"11/12","18:50","Villanueva de la Cañada - Colegio SEK El Castillo"],["NBH","VAL",0,1,"11/12","18:00","Villanueva del Pardillo - Colegio Vallmont"],["SEKA","FRMC",1,0,"11/12","18:00","Villanueva de la Cañada - Colegio SEK El Castillo"]],
-   8:[["CNV","SEKA",null,null,"18/12","18:00","Villanueva de la Cañada - Colegio SEK El Castillo"],["RMJB","ESCC",null,null,"18/12","18:50","Villanueva del Pardillo - Colegio Vallmont"],["SEKB","NBN",null,null,"18/12","19:40","Villanueva de la Cañada - Colegio SEK El Castillo"],["VAL","NBL",null,null,"18/12","18:00","Villanueva del Pardillo - Colegio Vallmont"],["FRMC","ESC",null,null,"18/12","18:50","Villanueva de la Cañada - Colegio SEK El Castillo"]],
+   8:[["CNV","SEKA",0,1,"18/12","18:00","Villanueva de la Cañada - Colegio SEK El Castillo"],["RMJB","ESCC",14,3,"18/12","18:50","Villanueva del Pardillo - Colegio Vallmont"],["SEKB","NBN",0,3,"18/12","19:40","Villanueva de la Cañada - Colegio SEK El Castillo"],["VAL","NBL",7,1,"18/12","18:00","Villanueva del Pardillo - Colegio Vallmont"],["FRMC","ESC",3,4,"18/12","18:50","Villanueva de la Cañada - Colegio SEK El Castillo"]],
    9:[["CNV","RMJB",null,null,"15/01","19:40","Villanueva de la Cañada - Colegio SEK El Castillo"],["ESCC","SEKB",null,null,"15/01","18:50","Villanueva de la Cañada - Colegio SEK El Castillo"],["NBN","VAL",null,null,"15/01","19:40","Villanueva del Pardillo - Colegio Vallmont"],["NBH","FRMC",null,null,"15/01","18:50","Villanueva del Pardillo - Colegio Vallmont"],["SEKA","ESC",null,null,"15/01","18:00","Villanueva de la Cañada - Colegio SEK El Castillo"]],
    10:[["SEKA","RMJB",null,null,"22/01","18:00","Villanueva de la Cañada - Colegio SEK El Castillo"],["SEKB","CNV",null,null,"22/01","19:40","Villanueva de la Cañada - Colegio SEK El Castillo"],["VAL","ESCC",null,null,"22/01","18:00","Villanueva del Pardillo - Colegio Vallmont"],["FRMC","NBL",null,null,"22/01","18:50","Villanueva del Pardillo - Colegio Vallmont"],["ESC","NBH",null,null,"22/01","18:50","Villanueva de la Cañada - Colegio SEK El Castillo"]]
   },
@@ -1869,7 +1870,8 @@ const PREBENJAMINB={
    2:{ref:"Moreno Orellana, Rodrigo"},
    3:{ref:"Botaro Ruiz, Adrián"},
    4:{ref:"Sánchez Rodríguez, Álvaro"},
-   5:{ref:"Viles Martínez, Diego"}
+   5:{ref:"Viles Martínez, Diego"},
+   8:{ref:"Mota Borja, Gabriel"}
   },
   scorers:[],
   scorersNote:"La RFFM no publica goleadores en esta categoría.",
@@ -1910,7 +1912,7 @@ const PREBENJAMINC={
    5:[["NBN","ESC",1,0,"20/11","18:50","Villanueva de la Cañada - Colegio SEK El Castillo"],["NBL","CNV",0,1,"20/11","19:40","Villanueva del Pardillo - Colegio Vallmont"],["NBH","RMJB",1,0,"20/11","18:50","Villanueva del Pardillo - Colegio Vallmont"],["ESCB","SEKB",0,0,"20/11","19:40","Villanueva de la Cañada - Colegio SEK El Castillo"],["FRMC","VAL",0,1,"20/11","18:00","Villanueva del Pardillo - Colegio Vallmont"]],
    6:[["ESC","SEKA",0,1,"27/11","18:00","Villanueva de la Cañada - Colegio SEK El Castillo"],["CNV","NBN",0,0,"27/11","19:40","Villanueva del Pardillo - Colegio Vallmont"],["RMJB","NBL",1,0,"27/11","18:50","Villanueva del Pardillo - Colegio Vallmont"],["SEKB","NBH",0,1,"27/11","18:50","Villanueva de la Cañada - Colegio SEK El Castillo"],["VAL","ESCB",1,0,"27/11","18:00","Villanueva del Pardillo - Colegio Vallmont"]],
    7:[["ESC","CNV",0,1,"11/12","18:50","Villanueva del Pardillo - Colegio Vallmont"],["NBN","RMJB",0,1,"11/12","19:40","Villanueva de la Cañada - Colegio SEK El Castillo"],["NBL","SEKB",1,0,"11/12","18:50","Villanueva de la Cañada - Colegio SEK El Castillo"],["NBH","VAL",0,1,"11/12","18:00","Villanueva del Pardillo - Colegio Vallmont"],["SEKA","FRMC",1,0,"11/12","18:00","Villanueva de la Cañada - Colegio SEK El Castillo"]],
-   8:[["CNV","SEKA",null,null,"18/12","18:00","Villanueva de la Cañada - Colegio SEK El Castillo"],["RMJB","ESC",null,null,"18/12","18:50","Villanueva del Pardillo - Colegio Vallmont"],["SEKB","NBN",null,null,"18/12","19:40","Villanueva de la Cañada - Colegio SEK El Castillo"],["VAL","NBL",null,null,"18/12","18:00","Villanueva del Pardillo - Colegio Vallmont"],["FRMC","ESCB",null,null,"18/12","18:50","Villanueva de la Cañada - Colegio SEK El Castillo"]],
+   8:[["CNV","SEKA",0,1,"18/12","18:00","Villanueva de la Cañada - Colegio SEK El Castillo"],["RMJB","ESC",14,3,"18/12","18:50","Villanueva del Pardillo - Colegio Vallmont"],["SEKB","NBN",0,3,"18/12","19:40","Villanueva de la Cañada - Colegio SEK El Castillo"],["VAL","NBL",7,1,"18/12","18:00","Villanueva del Pardillo - Colegio Vallmont"],["FRMC","ESCB",3,4,"18/12","18:50","Villanueva de la Cañada - Colegio SEK El Castillo"]],
    9:[["CNV","RMJB",null,null,"15/01","19:40","Villanueva de la Cañada - Colegio SEK El Castillo"],["ESC","SEKB",null,null,"15/01","18:50","Villanueva de la Cañada - Colegio SEK El Castillo"],["NBN","VAL",null,null,"15/01","19:40","Villanueva del Pardillo - Colegio Vallmont"],["NBH","FRMC",null,null,"15/01","18:50","Villanueva del Pardillo - Colegio Vallmont"],["SEKA","ESCB",null,null,"15/01","18:00","Villanueva de la Cañada - Colegio SEK El Castillo"]],
    10:[["SEKA","RMJB",null,null,"22/01","18:00","Villanueva de la Cañada - Colegio SEK El Castillo"],["SEKB","CNV",null,null,"22/01","19:40","Villanueva de la Cañada - Colegio SEK El Castillo"],["VAL","ESC",null,null,"22/01","18:00","Villanueva del Pardillo - Colegio Vallmont"],["FRMC","NBL",null,null,"22/01","18:50","Villanueva del Pardillo - Colegio Vallmont"],["ESCB","NBH",null,null,"22/01","18:50","Villanueva de la Cañada - Colegio SEK El Castillo"]]
   },
@@ -1925,7 +1927,8 @@ const PREBENJAMINC={
    4:{ref:"Sánchez Rodríguez, Álvaro"},
    5:{ref:"Viles Martínez, Diego"},
    6:{ref:"Viles Martínez, Diego"},
-   7:{ref:"Bravo Aparicio, Eduardo"}
+   7:{ref:"Bravo Aparicio, Eduardo"},
+   8:{ref:"Mota Borja, Pascual"}
   },
   scorers:[],
   scorersNote:"La RFFM no publica goleadores en esta categoría.",
@@ -2010,18 +2013,18 @@ const PREBENJAMINE={
     FPAD:{n:"C.D.E. F.P.A. Las Rozas 'D'",k:[C.naranja,C.naranja]},
     FRMB:{n:"S.A.D. Fundación Rayo Majadahonda 'B'",k:[C.blanco,C.azul]}
   },
-  order:["NBF","LRB","EFBA","VCB","NBI","QUI","FRMB","NBJ","FPAD","ESC","NBM","EFBB"],
+  order:["LRB","NBF","EFBA","VCB","NBI","QUI","FPAD","FRMB","NBJ","ESC","EFBB","NBM"],
   zones:{}, zoneLegend:[],
   dates:["16/10","23/10","06/11","13/11","20/11","27/11","11/12","18/12","15/01","22/01","29/01"],
   m:{
    1:[["NBF","NBI",1,0,"16/10","18:00","Brunete - Los Arcos"],["VCB","NBJ",1,0,"16/10","18:00","Brunete - Los Arcos"],["QUI","NBM",1,0,"16/10","18:50","Brunete - Los Arcos"],["EFBA","EFBB",1,0,"16/10","19:40","Brunete - Los Arcos"],["LRB","FRMB",8,2,"27/10","17:50","Majadahonda - Inst. Dep. La Oliva (Centro Oeste)"],["ESC","FPAD",0,1,"27/10","18:30","Las Rozas - Recinto Ferial"]],
    2:[["FRMB","QUI",0,1,"23/10","18:00","Brunete - Los Arcos"],["FPAD","LRB",0,1,"23/10","18:00","Brunete - Los Arcos"],["NBI","EFBA",0,1,"23/10","18:50","Brunete - Los Arcos"],["NBJ","NBF",0,1,"23/10","18:50","Brunete - Los Arcos"],["NBM","VCB",0,1,"23/10","19:40","Brunete - Los Arcos"],["EFBB","ESC",0,1,"23/10","19:40","Brunete - Los Arcos"]],
-   3:[["NBI","NBJ",1,0,"06/11","19:40","Brunete - Los Arcos"],["NBF","NBM",1,0,"06/11","18:00","Brunete - Los Arcos"],["VCB","FRMB",1,0,"06/11","18:50","Brunete - Los Arcos"],["QUI","FPAD",1,0,"06/11","18:50","Brunete - Los Arcos"],["LRB","EFBB",1,0,"06/11","19:40","Brunete - Los Arcos"],["EFBA","ESC",1,0,"06/11","18:00","Brunete - Los Arcos"]],
+   3:[["NBI","NBJ",1,0,"06/11","19:40","Brunete - Los Arcos"],["NBF","NBM",1,0,"06/11","18:00","Brunete - Los Arcos"],["VCB","FRMB",0,0,"06/11","18:50","Brunete - Los Arcos"],["QUI","FPAD",1,0,"06/11","18:50","Brunete - Los Arcos"],["LRB","EFBB",1,0,"06/11","19:40","Brunete - Los Arcos"],["EFBA","ESC",1,0,"06/11","18:00","Brunete - Los Arcos"]],
    4:[["NBJ","EFBA",0,1,"13/11","18:00","Brunete - Los Arcos"],["NBM","NBI",0,1,"13/11","18:50","Brunete - Los Arcos"],["FRMB","NBF",0,1,"13/11","19:40","Brunete - Los Arcos"],["FPAD","VCB",0,1,"13/11","18:50","Brunete - Los Arcos"],["EFBB","QUI",0,1,"13/11","18:00","Brunete - Los Arcos"],["ESC","LRB",0,1,"13/11","19:40","Brunete - Los Arcos"]],
-   5:[["NBJ","NBM",1,0,"20/11","19:40","Brunete - Los Arcos"],["NBI","FRMB",0,0,"20/11","18:00","Brunete - Los Arcos"],["NBF","FPAD",1,0,"20/11","18:50","Brunete - Los Arcos"],["VCB","EFBB",1,0,"20/11","18:50","Brunete - Los Arcos"],["QUI","ESC",1,0,"20/11","19:40","Brunete - Los Arcos"],["EFBA","LRB",0,0,"20/11","18:00","Brunete - Los Arcos"]],
+   5:[["NBJ","NBM",1,0,"20/11","19:40","Brunete - Los Arcos"],["NBI","FRMB",1,0,"20/11","18:00","Brunete - Los Arcos"],["NBF","FPAD",1,0,"20/11","18:50","Brunete - Los Arcos"],["VCB","EFBB",1,0,"20/11","18:50","Brunete - Los Arcos"],["QUI","ESC",1,0,"20/11","19:40","Brunete - Los Arcos"],["EFBA","LRB",0,1,"20/11","18:00","Brunete - Los Arcos"]],
    6:[["NBM","EFBA",0,1,"27/11","18:00","Brunete - Los Arcos"],["FRMB","NBJ",1,0,"27/11","18:50","Brunete - Los Arcos"],["FPAD","NBI",0,1,"27/11","18:50","Brunete - Los Arcos"],["EFBB","NBF",0,1,"27/11","18:00","Brunete - Los Arcos"],["ESC","VCB",0,1,"27/11","19:40","Brunete - Los Arcos"],["LRB","QUI",1,0,"27/11","19:40","Brunete - Los Arcos"]],
    7:[["NBM","FRMB",0,1,"11/12","18:50","Brunete - Los Arcos"],["NBJ","FPAD",0,0,"11/12","18:50","Brunete - Los Arcos"],["NBI","EFBB",1,0,"11/12","18:00","Brunete - Los Arcos"],["NBF","ESC",1,0,"11/12","19:40","Brunete - Los Arcos"],["VCB","LRB",0,1,"11/12","19:40","Brunete - Los Arcos"],["EFBA","QUI",1,0,"11/12","18:00","Brunete - Los Arcos"]],
-   8:[["FRMB","EFBA",null,null,"18/12","18:00","Brunete - Los Arcos"],["FPAD","NBM",null,null,"18/12","19:40","Brunete - Los Arcos"],["EFBB","NBJ",null,null,"18/12","18:00","Brunete - Los Arcos"],["ESC","NBI",null,null,"18/12","19:40","Brunete - Los Arcos"],["LRB","NBF",null,null,"18/12","18:50","Brunete - Los Arcos"],["QUI","VCB",null,null,"18/12","18:50","Brunete - Los Arcos"]],
+   8:[["FRMB","EFBA",0,1,"18/12","18:00","Brunete - Los Arcos"],["FPAD","NBM",1,0,"18/12","19:40","Brunete - Los Arcos"],["EFBB","NBJ",1,0,"18/12","18:00","Brunete - Los Arcos"],["ESC","NBI",0,1,"18/12","19:40","Brunete - Los Arcos"],["LRB","NBF",1,0,"18/12","18:50","Brunete - Los Arcos"],["QUI","VCB",0,1,"18/12","18:50","Brunete - Los Arcos"]],
    9:[["FRMB","FPAD",null,null,"15/01","18:50","Brunete - Los Arcos"],["NBM","EFBB",null,null,"15/01","18:00","Brunete - Los Arcos"],["NBJ","ESC",null,null,"15/01","18:50","Brunete - Los Arcos"],["NBI","LRB",null,null,"15/01","19:40","Brunete - Los Arcos"],["NBF","QUI",null,null,"15/01","18:00","Brunete - Los Arcos"],["EFBA","VCB",null,null,"15/01","19:40","Brunete - Los Arcos"]]
   },
   pairs:{
@@ -2035,7 +2038,8 @@ const PREBENJAMINE={
    4:{ref:"Viles Martínez, Diego"},
    5:{ref:"Rodríguez Martín, Alejandro"},
    6:{ref:"Rodríguez Martín, Alejandro"},
-   7:{ref:"Rodríguez Martín, Alejandro"}
+   7:{ref:"Rodríguez Martín, Alejandro"},
+   8:{ref:"Navarro Martín, Álvaro"}
   },
   scorers:[],
   scorersNote:"La RFFM no publica goleadores en esta categoría.",
@@ -2223,7 +2227,7 @@ DEBUTANTEC.teamName="EE PP San Fernando Escolapios Pozuelo 'C'";
 const DATA={"segunda-aficionado":AFICIONADO,"infantil-a":INFANTILA,alevin:ALEVIN,"alevin-f7-a":ALEVINF7A,"alevin-f7-b":ALEVINF7B,"alevin-f7-c":ALEVINF7C,"alevin-fem":ALEVINFEM,benjamin:BENJAMIN,"benjamin-b":BENJAMINB,"benjamin-c":BENJAMINC,"benjamin-d":BENJAMIND,"prebenjamin-a":PREBENJAMINA,"prebenjamin-b":PREBENJAMINB,"prebenjamin-c":PREBENJAMINC,"prebenjamin-d":PREBENJAMIND,"prebenjamin-e":PREBENJAMINE,"debutante-a":DEBUTANTEA,"debutante-b":DEBUTANTEB,"debutante-c":DEBUTANTEC};
 const COMPS=DATA;
 /* Actualización automática (lunes a viernes): fecha de la última revisión y cambios detectados en horarios/sedes */
-const UPDATED="18 dic 2026, 08:26";
+const UPDATED="19 dic 2026, 08:27";
 const CHANGES=[{"team":"infantil-a","j":10,"when":"sáb 5 dic, 08:21","txt":"El partido contra el Dux Internacional cambia de campo: pasa de Villaviciosa de Odón 1 a Villaviciosa de Odón 2 (sáb 19 dic, 12:00)"}];
 
 const LOGO="data:image/png;base64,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";
